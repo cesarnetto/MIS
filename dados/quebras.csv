@@ -1,8 +1,0 @@
-Data Inicio;Hora Inicio;Data Término;Hora Término;Semana (W);Tempo min;Máquina;Operação;Descrição Falha;TURNO;Categoria
-05/01/2026;08:00;05/01/2026;08:30;W2;30;Prensa A;10;Falha de sensor;1º;Elétrica
-06/01/2026;15:20;06/01/2026;16:00;W2;40;Esteira B;20;Desalinhamento da correia;2º;Mecânica
-07/01/2026;23:50;08/01/2026;00:10;W2;20;Prensa A;10;Vazamento de ar;3º;Pneumática
-08/01/2026;09:00;08/01/2026;09:15;W2;15;Robô C;30;Perda de referência;1º;Automação
-09/01/2026;15:15;09/01/2026;16:00;W2;45;Prensa A;10;Travamento de guia;2º;Mecânica
-10/01/2026;08:15;10/01/2026;08:25;W2;10;Esteira B;20;Falha de sensor;1º;Elétrica
-11/01/2026;10:00;11/01/2026;10:20;W2;20;Robô C;30;Perda de comunicação;1º;Automação
