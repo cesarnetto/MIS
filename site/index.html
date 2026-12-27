@@ -28,17 +28,16 @@
 <div>
 <h1 id=heading>
 </h1>
-<small id=sub>
-</small>
+
 </div>
 <div class=actions>
-<button onclick="csv()">⇩　Exportar CSV</button>
+<button hidden id="pedido" class="primary" onclick="solicitar()">Solicitar exportação CSV</button>
 <button hidden id=importBtn class=primary onclick="pick()">⇧　Importar CSV</button>
 </div>
 </div>
 <article class=filters id=filters>
 </article>
-<div id=panel>
+<div role="alert" id="aviso" hidden></div><div id=panel>
 </div>
 <article style="padding:0;overflow:hidden">
 <div class=row style="padding:18px">
@@ -53,8 +52,8 @@
 <input hidden type=file id=upload accept=".csv,text/csv" onchange="readFile(this.files[0])">
 <dialog id=modal>
 </dialog>
-<script src="config.js">
+<script src="config.js?v=3">
 </script>
-<script src="app.js">
+<script src="app.js?v=3">
 </script>
 </html>

@@ -60,3 +60,8 @@ b{font-size:23px}
 
 
 [hidden]{display:none!important}
+#aviso{padding:12px;color:#ffc480}
+#pedido:disabled{opacity:.5;cursor:default}
+#grid{max-height:65vh}
+th{position:sticky;top:0}
+dialog p{line-height:1.5}
