@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang=pt-BR>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>MIS | Manutenção</title>
+<link rel="stylesheet" href="styles.css">
+<header>
+<nav>
+<svg width="36" height="36" viewBox="0 0 36 36">
+<rect width="36" height="36" rx="9" fill="#39dfcb"/>
+<path d="M4 19H11L15 9L21 27L25 17H32" fill="none" stroke="#09212b" stroke-width="3"/>
+</svg>
+<strong>MIS</strong>
+<small style="margin-right:3%">Maintenance Intelligence System</small>
+<button id="dash" onclick="page(0)">Visão geral</button>
+<button id="log" onclick="page(1)">Quebras</button>
+<span class=push id=badge>
+</span>
+<select hidden id=mode onchange="start()">
+<option value=shared>Base compartilhada</option>
+<option value=demo>Demonstração</option>
+<option value=file>Base CSV</option>
+</select>
+</nav>
+</header>
+<main>
+<div class="row title">
+<div>
+<h1 id=heading>
+</h1>
+<small id=sub>
+</small>
+</div>
+<div class=actions>
+<button onclick="csv()">⇩　Exportar CSV</button>
+<button hidden id=importBtn class=primary onclick="pick()">⇧　Importar CSV</button>
+</div>
+</div>
+<article class=filters id=filters>
+</article>
+<div id=panel>
+</div>
+<article style="padding:0;overflow:hidden">
+<div class=row style="padding:18px">
+<h2 id=recent>
+</h2>
+<button class=link id=more onclick="page(1)">Ver todas →</button>
+</div>
+<div style="overflow:auto" id=grid>
+</div>
+</article>
+</main>
+<input hidden type=file id=upload accept=".csv,text/csv" onchange="readFile(this.files[0])">
+<dialog id=modal>
+</dialog>
+<script src="config.js">
+</script>
+<script src="app.js">
+</script>
+</html>
